@@ -8,3 +8,4 @@ Introduction about medicine dispensing bot :-
 Dispensing medicine means giving patients their appropriate medicines. In todays life it is done by nurses which consumes their valuable time also they have other things to take care. The bot will deliver the medicines to the patients according to the inputs by the doctors. Automated dispensing robots are easy to program, simple to operate and compatible with all types and controllers. This will save a lot amount of time of the nurses also it will reduce  some burden upon the nurses. In todays pandemic where we have to isolate ourselves from patients these bots will save many lives.
 
 
+1. What are the existing solutions for medicine dispensing bot :-
