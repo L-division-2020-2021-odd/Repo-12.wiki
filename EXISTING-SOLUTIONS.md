@@ -1,0 +1,4 @@
+# EXISTING SOLUTIONS:
+## 1.AUTOMATIC PILL DISPENSER:
+ ![Automatic pill dispenser](https://content.instructables.com/ORIG/F6E/JHKJ/JQ2O66GP/F6EJHKJJQ2O66GP.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=42dc5c6fd65c14f81dcb1aaff75a0f01)
+> ### This is a pill dispenser robot able to provide the patient the correct amount and type of medicine pills. The dosing of the pill is performed automatically at the correct time of the day, preceded by an alarm. When empty, the machine is easily refilled by the user. The dispensing and refilling mechanism is controlled using an application connected via Bluetooth to the robot and using two buttons.
