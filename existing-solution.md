@@ -1,0 +1,2 @@
+## 2. SMART MEDICATION DISPENSER
+###  It is a device which is designed specifically for users who take medication without close professional supervision. It relieves the user of the error prone tasks of administering wrong medicine at wrong time. The user is required to press a button to get the pill and reset the alarm button. It passes three types of data to medication monitoring server that is the patient's medication state, device state, and the system settings. The medications are loaded into the dispenser, and each dose is dispensed according to a preset schedule.
