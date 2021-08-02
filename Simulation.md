@@ -7,3 +7,9 @@
 
 # Video Documentation
 [Click here to watch our Video Documentation](https://drive.google.com/file/d/1p-mxIR0oJ3PmrvBykbeRQ6RvbGbfBswu/view?usp=drive_web)
+
+## 360 View
+![view](https://user-images.githubusercontent.com/83637074/127849253-fa593415-60fb-46c6-9c88-3cffcdcd3f71.gif)
+
+## 3D Model Animation
+![animation](https://user-images.githubusercontent.com/83637074/127849382-ba3ab8d8-2b46-4fa9-aa84-35a119d6e357.gif)
