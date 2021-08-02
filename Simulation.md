@@ -13,3 +13,6 @@
 
 ## 3D Model Animation
 ![animation](https://user-images.githubusercontent.com/83637074/127849382-ba3ab8d8-2b46-4fa9-aa84-35a119d6e357.gif)
+
+## Circuit Simulation
+![simulation](https://user-images.githubusercontent.com/83637074/127852439-6a577a7d-5dcb-44f9-a96c-63d4954faefe.gif)
